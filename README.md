@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TicketFlow - React Implementation
 
 A robust ticket management web application built with React, featuring authentication, dashboard, and full CRUD operations for tickets.
@@ -135,3 +136,6 @@ This completes the React implementation with all the required features:
 ✅ **Protected Routes** with session management  
 
 The app uses localStorage for data persistence and includes demo credentials for testing. All components are fully functional with proper state management and user feedback.
+=======
+# React.Ticketing.AI.SLOP
+>>>>>>> b0a96cbc7630314e542e2ef4db6802107781ef83
